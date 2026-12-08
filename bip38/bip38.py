@@ -7,7 +7,7 @@
 from typing import (
     Type, Union, Optional, Literal, List
 )
-from pyaes import AESModeOfOperationECB
+from Crypto.Cipher import AES
 from Crypto.Protocol.KDF import scrypt
 
 import unicodedata
@@ -228,7 +228,7 @@ class BIP38:
         )
         derived_half_1, derived_half_2 = key[0:32], key[32:64]
 
-        aes: AESModeOfOperationECB = AESModeOfOperationECB(derived_half_2)
+        aes = AES.new(derived_half_2, AES.MODE_ECB)
         encrypted_half_1: bytes = aes.encrypt(integer_to_bytes(
             bytes_to_integer(private_key.raw()[0:16]) ^ bytes_to_integer(derived_half_1[0:16]), 16
         ))
@@ -335,7 +335,7 @@ class BIP38:
         scrypt_hash: bytes = scrypt(pass_point, salt, 64, 1024, 1, 1)
         derived_half_1, derived_half_2, key = scrypt_hash[:16], scrypt_hash[16:32], scrypt_hash[32:]
 
-        aes: AESModeOfOperationECB = AESModeOfOperationECB(key)
+        aes = AES.new(key, AES.MODE_ECB)
         encrypted_half_1: bytes = aes.encrypt(integer_to_bytes(
             bytes_to_integer(seed_b[:16]) ^ bytes_to_integer(derived_half_1), 16
         ))
@@ -452,7 +452,7 @@ class BIP38:
         scrypt_hash: bytes = scrypt(pass_point, salt, 64, 1024, 1, 1)
         derived_half_1, derived_half_2, key = encrypted_point_b[1:17], encrypted_point_b[17:], scrypt_hash[32:]
 
-        aes: AESModeOfOperationECB = AESModeOfOperationECB(key)
+        aes = AES.new(key, AES.MODE_ECB)
         point_b_half_1: bytes = integer_to_bytes(
             bytes_to_integer(aes.decrypt(derived_half_1)) ^ bytes_to_integer(scrypt_hash[:16]), 16
         )
@@ -571,7 +571,7 @@ class BIP38:
             encrypted_half_1: bytes = encrypted_wif_decode[7:23]
             encrypted_half_2: bytes = encrypted_wif_decode[23:39]
 
-            aes: AESModeOfOperationECB = AESModeOfOperationECB(derived_half_2)
+            aes = AES.new(derived_half_2, AES.MODE_ECB)
             decrypted_half_2: bytes = aes.decrypt(encrypted_half_2)
             decrypted_half_1: bytes = aes.decrypt(encrypted_half_1)
 
@@ -632,7 +632,7 @@ class BIP38:
             encrypted_seed_b: bytes = scrypt(pre_public_key.raw_compressed(), salt, 64, 1024, 1, 1)
             key: bytes = encrypted_seed_b[32:]
 
-            aes: AESModeOfOperationECB = AESModeOfOperationECB(key)
+            aes = AES.new(key, AES.MODE_ECB)
             encrypted_half_1_half_2_seed_b_last_3 = integer_to_bytes(
                 bytes_to_integer(aes.decrypt(encrypted_half_2)) ^ bytes_to_integer(encrypted_seed_b[16:32]), 16
             )

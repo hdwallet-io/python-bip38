@@ -1,4 +1,2 @@
-pyaes>=1.6.1,<2
-pycryptodome>=3.23.0,<4
-six>=1.16.0,<2
+pycryptodome>=3.23.0,<5
 ecdsa>=0.18.0,<1
