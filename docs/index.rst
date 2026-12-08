@@ -2,7 +2,7 @@
 Bitcoin Improvement Proposal - 0038 / BIP38
 ===========================================
 
-|Build Status| |PyPI Version| |Documentation Status| |PyPI License| |PyPI Python Version| |Coverage Status|
+|Build Status| |PyPI Version| |Documentation Status| |PyPI License| |PyPI Python Version| |Coverage Status| |PyPI Downloads|
 
 .. |Build Status| image:: https://img.shields.io/github/actions/workflow/status/hdwallet-io/python-bip38/build.yml
    :target: https://github.com/hdwallet-io/python-bip38/actions/workflows/build.yml
@@ -21,6 +21,9 @@ Bitcoin Improvement Proposal - 0038 / BIP38
 
 .. |Coverage Status| image:: https://coveralls.io/repos/github/hdwallet-io/python-bip38/badge.svg?branch=master
    :target: https://coveralls.io/github/hdwallet-io/python-bip38?branch=master
+
+.. |PyPI Downloads| image:: https://static.pepy.tech/personalized-badge/bip38?period=total&units=international_system&left_color=gray&right_color=black&left_text=downloads
+   :target: https://pepy.tech/projects/bip38
 
 A Python library for the implementation of Bitcoin Improvement Proposal - 0038 / (BIP38) protocol.
 This library supports both `No EC-multiply <https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-flag-is-not-used>`_ and `EC-multiply <https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-mode-is-used>`_ modes and is compatible with over 150+ cryptocurrencies.
