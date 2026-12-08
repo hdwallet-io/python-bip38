@@ -1,6 +1,6 @@
 # Bitcoin Improvement Proposal - 0038 / BIP38
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/hdwallet-io/python-bip38/build.yml)](https://github.com/hdwallet-io/python-bip38/actions/workflows/build.yml)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/hdwallet-io/python-bip38/tests.yml)](https://github.com/hdwallet-io/python-bip38/actions/workflows/tests.yml)
 [![PyPI Version](https://img.shields.io/pypi/v/bip38.svg?color=blue)](https://pypi.org/project/bip38)
 [![Documentation Status](https://readthedocs.org/projects/bip38/badge/?version=master)](https://bip38.readthedocs.io)
 [![PyPI License](https://img.shields.io/pypi/l/bip38?color=black)](https://pypi.org/project/bip38)

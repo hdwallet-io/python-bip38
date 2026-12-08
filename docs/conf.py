@@ -101,7 +101,7 @@ html_static_path = ["static", "static/css"]
 # Autodoc member order
 autodoc_member_order = "bysource"
 
-# EPUB skips badge images it can't type (e.g. the "build.yml" status badge); don't fail on that
+# EPUB skips badge images it can't type (e.g. the "tests.yml" status badge); don't fail on that
 suppress_warnings = ["epub.unknown_project_files"]
 
 

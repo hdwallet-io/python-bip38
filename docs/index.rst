@@ -4,8 +4,8 @@ Bitcoin Improvement Proposal - 0038 / BIP38
 
 |Build Status| |PyPI Version| |Documentation Status| |PyPI License| |PyPI Python Version| |Coverage Status| |PyPI Downloads|
 
-.. |Build Status| image:: https://img.shields.io/github/actions/workflow/status/hdwallet-io/python-bip38/build.yml
-   :target: https://github.com/hdwallet-io/python-bip38/actions/workflows/build.yml
+.. |Build Status| image:: https://img.shields.io/github/actions/workflow/status/hdwallet-io/python-bip38/tests.yml
+   :target: https://github.com/hdwallet-io/python-bip38/actions/workflows/tests.yml
 
 .. |PyPI Version| image:: https://img.shields.io/pypi/v/bip38.svg?color=blue
    :target: https://pypi.org/project/bip38
