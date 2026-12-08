@@ -7,7 +7,7 @@
 from typing import List
 
 __name__: str = "bip38"
-__version__: str = "v1.5.0b1"
+__version__: str = "v1.5.0b2"
 __license__: str = "MIT"
 __author__: str = "Meheret Tesfaye Batu"
 __email__: str = "meherett.batu@gmail.com"
