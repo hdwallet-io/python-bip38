@@ -1,5 +1,39 @@
 # Changelog
 
+## [v1.5.0](https://github.com/hdwallet-io/python-bip38/tree/v1.5.0) (2026-12-08)
+
+[Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.4.1...v1.5.0)
+
+**Fix Bugs:**
+
+- Pass an explicit byte width where a fixed-length value is required, so values beginning with `0x00` are no longer built one byte short. This fixes keys that encrypted successfully but could never be decrypted, and correct passphrases being reported as incorrect. [@RexStarBSV](https://github.com/RexStarBSV)
+- Stop installing the `examples` folder as a top-level `examples` package.
+- Point the Tracker project URL to the GitHub issues page.
+- Fix the tox environments, which never installed the package and ran every environment on the same Python interpreter.
+
+**Improvements:**
+
+- Migrate packaging from `setup.py` & `requirements/*.txt` to `pyproject.toml` (PEP 621), with `docs` and `tests` extras.
+- Use the SPDX `MIT` license expression (PEP 639).
+- Include the complete `tests` folder in the source distribution.
+- Add Python 3.14 support.
+- Drop Python 3.9 support (end-of-life since October 2025); Python 3.9 users keep receiving v1.4.1.
+- Split CI into a test workflow (pull requests, release tags and manual runs) and a publish workflow that, after all tests pass, publishes tagged releases to PyPI with Trusted Publishing and creates the GitHub release with the same files.
+- Build the documentation on Read the Docs with Ubuntu 24.04 & Python 3.13 (Sphinx 9.2), and fail the build on warnings.
+- Replace the donation addresses in the README with Bitcoin and EVM-Chains QR codes.
+
+**Dependencies:**
+
+- Update: `pycryptodome` 3.23.0,<5 package
+- Drop: `pyaes` package (AES now uses `pycryptodome`)
+- Drop: `six` package
+- Update: `sphinx` 8.1.3,<10 & `furo` 2025.12.19 docs packages
+- Update: `pytest` 8.3.2,<10 tests package
+
+**Merged pull requests:**
+
+- [[#6](https://github.com/hdwallet-io/python-bip38/pull/6)] Fix: pass an explicit byte width where a fixed-length value is required
+
 ## [v1.4.1](https://github.com/hdwallet-io/python-bip38/tree/v1.4.1) (2025-07-12)
 
 [Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.4.0...v1.4.1)

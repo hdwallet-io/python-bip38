@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 
-# Copyright © 2023-2025, Meheret Tesfaye Batu <meherett.batu@gmail.com>
+# Copyright © 2023-2026, Meheret Tesfaye Batu <meherett.batu@gmail.com>
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or https://opensource.org/license/mit
 
 from typing import List
 
 __name__: str = "bip38"
-__version__: str = "v1.4.1"
+__version__: str = "v1.5.0b1"
 __license__: str = "MIT"
 __author__: str = "Meheret Tesfaye Batu"
 __email__: str = "meherett.batu@gmail.com"
