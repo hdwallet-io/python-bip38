@@ -16,7 +16,7 @@ __description__: str = "A Python library for implementation of Bitcoin Improveme
 __url__: str = "https://hdwallet.io"
 __source__: str = "https://github.com/hdwallet-io/python-bip38"
 __changelog__: str = f"{__source__}/blob/master/CHANGELOG.md"
-__tracker__: str = f"{__url__}/issues"
+__tracker__: str = f"{__source__}/issues"
 __keywords__: List[str] = [
     "bip38", "bitcoin", "private-key", "hdwallet", "encrypt", "decrypt", "passphrase", "wif", "security"
 ]

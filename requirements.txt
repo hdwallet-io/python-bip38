@@ -1,2 +1,0 @@
-pycryptodome>=3.23.0,<5
-ecdsa>=0.18.0,<1

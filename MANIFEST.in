@@ -1,7 +1,5 @@
-include LICENSE
-include README.md
-include requirements.txt
-include requirements/*.txt
+graft tests
+graft examples
 
-recursive-exclude * __pycache__
-recursive-exclude * *.py[co]
+global-exclude __pycache__
+global-exclude *.py[co]

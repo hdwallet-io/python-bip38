@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bip38"
+dynamic = ["version"]
+description = "A Python library for implementation of Bitcoin Improvement Proposal - 0038 / BIP38 protocol."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Meheret Tesfaye Batu", email = "meherett.batu@gmail.com" }
+]
+keywords = [
+    "bip38", "bitcoin", "private-key", "hdwallet", "encrypt", "decrypt", "passphrase", "wif", "security"
+]
+requires-python = ">=3.9,<4"
+dependencies = [
+    "pycryptodome>=3.23.0,<5",
+    "ecdsa>=0.18.0,<1"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.optional-dependencies]
+docs = [
+    "sphinx>=8.1.3,<10",
+    "furo>=2024.8.6"
+]
+tests = [
+    "pytest>=8.3.2,<10",
+    "coverage>=7.6.4,<8",
+    "tox>=4.23.2,<5"
+]
+
+[project.urls]
+Homepage = "https://hdwallet.io"
+Documentation = "https://bip38.readthedocs.com"
+Source = "https://github.com/hdwallet-io/python-bip38"
+Changelog = "https://github.com/hdwallet-io/python-bip38/blob/master/CHANGELOG.md"
+Tracker = "https://github.com/hdwallet-io/python-bip38/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "bip38.info.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["bip38*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-vv"
+
+[tool.coverage.run]
+source = ["bip38"]
+omit = ["bip38/libs/*"]

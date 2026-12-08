@@ -1,4 +1,4 @@
-# This workflow will install Swap package dependencies, run tests and lint with a variety of Python versions.
+# This workflow tests BIP38 with a variety of Python versions, and publishes tagged releases to PyPI.
 
 name: BIP38
 
@@ -17,12 +17,12 @@ jobs:
     strategy:
       matrix:
         python-version: [
-          '3.9', '3.10', '3.11', '3.12', '3.13'
+          '3.9', '3.10', '3.11', '3.12', '3.13', '3.14'
         ]
     steps:
-    - uses: actions/checkout@master
+    - uses: actions/checkout@v5
     - name: Set up ${{ matrix.python-version }}
-      uses: actions/setup-python@master
+      uses: actions/setup-python@v6
       with:
         python-version: ${{ matrix.python-version }}
     - name: Install Dependencies
@@ -34,9 +34,38 @@ jobs:
         coverage run -m pytest
         coverage report
     - name: Submit Coverage to Coveralls
-      if: matrix.python-version == '3.12'
+      if: matrix.python-version == '3.12' && github.event_name == 'push'
       run: |
         pip install coveralls pyyaml
         coveralls
       env:
         COVERALLS_REPO_TOKEN: ${{ secrets.COVERALLS_REPO_TOKEN }}
+
+  publish:
+    # Publishes to PyPI with Trusted Publishing (no token), only for version tags and only after all tests pass
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: python
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/bip38/
+    permissions:
+      id-token: write
+    steps:
+    - uses: actions/checkout@v5
+    - name: Set up 3.12
+      uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - name: Build Distributions
+      run: |
+        python -m pip install --upgrade pip build twine
+        python -m build
+        twine check dist/*
+    - name: Check Tag Matches Version
+      run: |
+        test -f "dist/bip38-${GITHUB_REF_NAME#v}.tar.gz" || {
+          echo "Tag ${GITHUB_REF_NAME} does not match the package version in bip38/info.py"; exit 1;
+        }
+    - name: Publish to PyPI
+      uses: pypa/gh-action-pypi-publish@release/v1
