@@ -61,7 +61,7 @@ jobs:
         # Pre-releases are marked as such, so they never become the "Latest" release
         prerelease=""
         if echo "${GITHUB_REF_NAME}" | grep -qE '(a|b|rc)[0-9]+$'; then prerelease="--prerelease"; fi
-        gh release create "${GITHUB_REF_NAME}" dist/* \
+        gh release create "${GITHUB_REF_NAME}" dist/*.whl dist/*.tar.gz \
           --title "bip38 ${GITHUB_REF_NAME}" \
           --notes-file release-notes.md \
           --verify-tag ${prerelease}
