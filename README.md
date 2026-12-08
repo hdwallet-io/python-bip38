@@ -6,6 +6,7 @@
 [![PyPI License](https://img.shields.io/pypi/l/bip38?color=black)](https://pypi.org/project/bip38)
 [![PyPI Python Version](https://img.shields.io/pypi/pyversions/bip38.svg)](https://pypi.org/project/bip38)
 [![Coverage Status](https://coveralls.io/repos/github/hdwallet-io/python-bip38/badge.svg?branch=master)](https://coveralls.io/github/hdwallet-io/python-bip38)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/bip38?period=total&units=international_system&left_color=gray&right_color=black&left_text=downloads)](https://pepy.tech/projects/bip38)
 
 A Python library for the implementation of Bitcoin Improvement Proposal - 0038 / (BIP38) protocol.
 This library supports both [No EC-multiply](https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-flag-is-not-used) and [EC-multiply](https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-mode-is-used) modes and is compatible with over 150+ cryptocurrencies.
@@ -454,20 +455,22 @@ This module supports more than 150+ cryptocurrencies, including the following:
 
 ## Donations
 
-If this tool was helpful, support its development with a donation or a ⭐!
+If you find this library valuable, you can support by donating to one of the addresses below.
 
-- **Monero**: `47xYi7dw4VchWhbhacY6RZHDmmcxZdzPE9tLk84c7hE72bw6aLSMVFWPXxGMEEYofkjNjxoWfnLSHejS6yzRGnPqEtxfgZi`
-- **EVM-Chains**: `0xD3cbCB0B6F82A03C715D665b72dC44CEf54e6D9B` | `meherett.eth`
-- **Bitcoin**: `16c7ajUwHEMaafrceuYSrd35SDjmfVdjoS`
-
-> [!TIP]
-> We accept a wide range of cryptocurrencies! If you'd like to donate using another coin, generate an address using the following ECC public keys at [https://hdwallet.online](https://hdwallet.online):
->
-> - **SLIP10-Secp256k1**: [029890465120fb6c4efecdfcfd149f8333b0929b98976722a28ee39f5344d29eee](https://hdwallet.online/dumps/slip10-secp256k1/BTC?network=mainnet&hd=BIP32&from=public-key&public-key=029890465120fb6c4efecdfcfd149f8333b0929b98976722a28ee39f5344d29eee&public-key-type=compressed&format=JSON&exclude=root&generate=true)                                         
-> - **SLIP10-Ed25519**: [007ff5643c73e46e6c6a0dfd702894610505423e145dc8a93df19ff44eb011323b](https://hdwallet.online/dumps/slip10-ed25519/ALGO?network=mainnet&hd=BIP32&from=public-key&public-key=007ff5643c73e46e6c6a0dfd702894610505423e145dc8a93df19ff44eb011323b&format=JSON&exclude=root&generate=true)                                                       
-> - **Kholaw-Ed25519**: [005a49188ccd3d841dd877d7c00078da5c90452cbd69d4cef7a959f679fcc0e0e3](https://hdwallet.online/dumps/kholaw-ed25519/ADA?network=mainnet&hd=Cardano&from=public-key&public-key=005a49188ccd3d841dd877d7c00078da5c90452cbd69d4cef7a959f679fcc0e0e3&staking-public-key=005a49188ccd3d841dd877d7c00078da5c90452cbd69d4cef7a959f679fcc0e0e3&address-type=payment&format=JSON&exclude=root&generate=true) 
-> - **SLIP10-Ed25519-Blake2b**: [0051e8b29f7d0214dc96843cdbdcc071dc65397016ea6f7381f81bf42d76c7357c](https://hdwallet.online/dumps/slip10-ed25519-blake2b/XNO?network=mainnet&hd=BIP32&from=public-key&public-key=0051e8b29f7d0214dc96843cdbdcc071dc65397016ea6f7381f81bf42d76c7357c&format=JSON&exclude=root&generate=true)                                                    
-> - **SLIP10-Nist256p1**: [039ee4e2aadd6f4e7938d164b646c4b424114b8dd57252287151398ba0baf25780](https://hdwallet.online/dumps/slip10-nist256p1/NEO?network=mainnet&hd=BIP32&from=public-key&public-key=039ee4e2aadd6f4e7938d164b646c4b424114b8dd57252287151398ba0baf25780&format=JSON&exclude=root&generate=true)                                                       
+<table>
+  <tr>
+    <td align="center" style="padding: 25px;"><img src="https://raw.githubusercontent.com/meherett/meherett.github.io/refs/heads/master/public/png/donations/bitcoin.png" alt="Bitcoin donation QR code" width="225"></td>
+    <td align="center" style="padding: 25px;"><img src="https://raw.githubusercontent.com/meherett/meherett.github.io/refs/heads/master/public/png/donations/evm.png" alt="EVM-Chains donation QR code" width="225"></td>
+  </tr>
+  <tr>
+    <th align="center">Bitcoin</th>
+    <th align="center">EVM-Chains</th>
+  </tr>
+  <tr>
+    <td align="center">1ERyccKLgR58BCgCBjB9Gc7SFCuCpNF2jd</td>
+    <td align="center">0x95588Af254B66f766Ce79fCC2F3aA92A77C89f1c</td>
+  </tr>
+</table>
 
 ## License
 
