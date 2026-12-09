@@ -7,6 +7,7 @@
 import inspect
 
 from bip38 import cryptocurrencies
+from bip38.utils import integer_to_bytes
 
 # Create a dictionary of cryptocurrency classes in the BIP38 module
 BIP38_CRYPTOCURRENCIES: dict = {
@@ -55,8 +56,8 @@ for crypto in sorted(BIP38_CRYPTOCURRENCIES.keys()):
         # Add the network name, WIF prefix, and address prefix to the Markdown table.
         markdown_table += (
             f"<td align='center'><code>{net}</code></td>"
-            f"<td align='center'><code>0x{prefixes['wif_prefix']:02x}</code></td>"
-            f"<td align='center'><code>0x{prefixes['address_prefix']:02x}</code></td></tr>"
+            f"<td align='center'><code>0x{integer_to_bytes(prefixes['wif_prefix']).hex()}</code></td>"
+            f"<td align='center'><code>0x{integer_to_bytes(prefixes['address_prefix']).hex()}</code></td></tr>"
         )
 
         # Add the network name, WIF prefix, and address prefix to the reStructuredText table.
@@ -64,9 +65,9 @@ for crypto in sorted(BIP38_CRYPTOCURRENCIES.keys()):
             f"<td><p><code class='xref py py-class docutils literal notranslate'>"
             f"<span class='pre'>{net}</span></code></p></td>"
             f"<td><p><code class='xref py py-class docutils literal notranslate'>"
-            f"<span class='pre'>0x{prefixes['wif_prefix']:02x}</span></code></p></td>"
+            f"<span class='pre'>0x{integer_to_bytes(prefixes['wif_prefix']).hex()}</span></code></p></td>"
             f"<td><p><code class='xref py py-class docutils literal notranslate'>"
-            f"<span class='pre'>0x{prefixes['address_prefix']:02x}</span></code></p></td></tr>"
+            f"<span class='pre'>0x{integer_to_bytes(prefixes['address_prefix']).hex()}</span></code></p></td></tr>"
         )
 
 markdown_table += "</tbody></table>"

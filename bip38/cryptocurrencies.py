@@ -135,6 +135,22 @@ class BelaCoin(ICryptocurrency):
     }
 
 
+class Bismuth(ICryptocurrency):
+
+    # ECDSA addresses of github.com/bismuthfoundation/polysign (3 and 4 bytes version prefixes).
+    # Bismuth has no WIF format of its own, so the Bitcoin WIF prefixes are used.
+    NETWORKS = {
+        "mainnet": {
+            "wif_prefix": 0x80,
+            "address_prefix": 0x4f545b
+        },
+        "testnet": {
+            "wif_prefix": 0xef,
+            "address_prefix": 0x017ab685
+        }
+    }
+
+
 class BitCloud(ICryptocurrency):
 
     NETWORKS = {
