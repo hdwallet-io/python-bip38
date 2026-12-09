@@ -43,7 +43,7 @@ tests = [
 
 [project.urls]
 Homepage = "https://hdwallet.io"
-Documentation = "https://bip38.readthedocs.com"
+Documentation = "https://bip38.readthedocs.io"
 Source = "https://github.com/hdwallet-io/python-bip38"
 Changelog = "https://github.com/hdwallet-io/python-bip38/blob/master/CHANGELOG.md"
 Tracker = "https://github.com/hdwallet-io/python-bip38/issues"
