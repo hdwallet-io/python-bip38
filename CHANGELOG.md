@@ -1,5 +1,20 @@
 # Changelog
 
+## [v1.5.1](https://github.com/hdwallet-io/python-bip38/tree/v1.5.1) (2026-12-10)
+
+[Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.5.0...v1.5.1)
+
+**New Cryptocurrencies:**
+
+| Name                                              | Networks             |
+|:--------------------------------------------------|:--------------------:|
+| [Bismuth](https://github.com/bismuthfoundation)   | `mainnet`, `testnet` |
+
+**Fix Bugs:**
+
+- Fix: Documentation project URL to `https://bip38.readthedocs.io`
+- Fix: Multi-byte WIF and address prefixes shown without their leading zero in the cryptocurrencies table
+
 ## [v1.5.0](https://github.com/hdwallet-io/python-bip38/tree/v1.5.0) (2026-12-08)
 
 [Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.4.1...v1.5.0)
