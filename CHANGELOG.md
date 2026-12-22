@@ -1,5 +1,23 @@
 # Changelog
 
+## [v1.6.0](https://github.com/hdwallet-io/python-bip38/tree/v1.6.0) (2026-12-23)
+
+[Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.5.1...v1.6.0)
+
+**New Cryptocurrencies:**
+
+| Name                                                  | Networks  |
+|:------------------------------------------------------|:---------:|
+| [Triangles](https://github.com/SamiAhmed7777/tri7)    | `mainnet` |
+
+**New Additions:**
+
+- Add: Triangles cryptocurrency, with the WIF (193) and P2PKH address (65) prefixes of its chain source. [@meherett](https://github.com/meherett)
+
+**Enhancements:**
+
+- Update: README links to [bip38.js](https://github.com/hdwallet-io/bip38.js), the official TypeScript/JavaScript port of this library. [@meherett](https://github.com/meherett)
+
 ## [v1.5.1](https://github.com/hdwallet-io/python-bip38/tree/v1.5.1) (2026-12-10)
 
 [Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.5.0...v1.5.1)
