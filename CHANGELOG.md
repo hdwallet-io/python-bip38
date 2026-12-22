@@ -12,8 +12,8 @@
 
 **Fix Bugs:**
 
-- Fix: Documentation project URL to `https://bip38.readthedocs.io`
-- Fix: Multi-byte WIF and address prefixes shown without their leading zero in the cryptocurrencies table
+- Fix: Documentation project URL to `https://bip38.readthedocs.io`. @meherett
+- Fix: Multi-byte WIF and address prefixes shown without their leading zero in the cryptocurrencies table. @meherett
 
 ## [v1.5.0](https://github.com/hdwallet-io/python-bip38/tree/v1.5.0) (2026-12-08)
 
@@ -22,28 +22,28 @@
 **Fix Bugs:**
 
 - Pass an explicit byte width where a fixed-length value is required, so values beginning with `0x00` are no longer built one byte short. This fixes keys that encrypted successfully but could never be decrypted, and correct passphrases being reported as incorrect. @RexStarBSV
-- Stop installing the `examples` folder as a top-level `examples` package.
-- Point the Tracker project URL to the GitHub issues page.
-- Fix the tox environments, which never installed the package and ran every environment on the same Python interpreter.
+- Stop installing the `examples` folder as a top-level `examples` package. @meherett
+- Point the Tracker project URL to the GitHub issues page. @meherett
+- Fix the tox environments, which never installed the package and ran every environment on the same Python interpreter. @meherett
 
 **Improvements:**
 
-- Migrate packaging from `setup.py` & `requirements/*.txt` to `pyproject.toml` (PEP 621), with `docs` and `tests` extras.
-- Use the SPDX `MIT` license expression (PEP 639).
-- Include the complete `tests` folder in the source distribution.
-- Add Python 3.14 support.
-- Drop Python 3.9 support (end-of-life since October 2025); Python 3.9 users keep receiving v1.4.1.
-- Split CI into a test workflow (pull requests, release tags and manual runs) and a publish workflow that, after all tests pass, publishes tagged releases to PyPI with Trusted Publishing and creates the GitHub release with the same files.
-- Build the documentation on Read the Docs with Ubuntu 24.04 & Python 3.13 (Sphinx 9.2), and fail the build on warnings.
-- Replace the donation addresses in the README with Bitcoin and EVM-Chains QR codes.
+- Migrate packaging from `setup.py` & `requirements/*.txt` to `pyproject.toml` (PEP 621), with `docs` and `tests` extras. @meherett
+- Use the SPDX `MIT` license expression (PEP 639). @meherett
+- Include the complete `tests` folder in the source distribution. @meherett
+- Add Python 3.14 support. @meherett
+- Drop Python 3.9 support (end-of-life since October 2025); Python 3.9 users keep receiving v1.4.1. @meherett
+- Split CI into a test workflow (pull requests, release tags and manual runs) and a publish workflow that, after all tests pass, publishes tagged releases to PyPI with Trusted Publishing and creates the GitHub release with the same files. @meherett
+- Build the documentation on Read the Docs with Ubuntu 24.04 & Python 3.13 (Sphinx 9.2), and fail the build on warnings. @meherett
+- Replace the donation addresses in the README with Bitcoin and EVM-Chains QR codes. @meherett
 
 **Dependencies:**
 
-- Update: `pycryptodome` 3.23.0,<5 package
-- Drop: `pyaes` package (AES now uses `pycryptodome`)
-- Drop: `six` package
-- Update: `sphinx` 8.1.3,<10 & `furo` 2025.12.19 docs packages
-- Update: `pytest` 8.3.2,<10 tests package
+- Update: `pycryptodome` 3.23.0,<5 package. @meherett
+- Drop: `pyaes` package (AES now uses `pycryptodome`). @meherett
+- Drop: `six` package. @meherett
+- Update: `sphinx` 8.1.3,<10 & `furo` 2025.12.19 docs packages. @meherett
+- Update: `pytest` 8.3.2,<10 tests package. @meherett
 
 **Merged pull requests:**
 
@@ -55,12 +55,12 @@
 
 **Enhancements:**
 
-- Fix OpenSSL issue in Windows-OS
+- Fix OpenSSL issue in Windows-OS. @meherett
 
 **Dependencies:**
 
-- Add: `pycryptodome` 3.23.0,<4 package
-- Drop: `script` 0.8.20,<1 package
+- Add: `pycryptodome` 3.23.0,<4 package. @meherett
+- Drop: `script` 0.8.20,<1 package. @meherett
 
 ## [v1.4.0](https://github.com/hdwallet-io/python-bip38/tree/v1.4.0) (2025-07-09)
 
@@ -83,7 +83,7 @@
 
 **Improvements:**
 
-- Include a Source link in our PyPI metadata, pointing directly to this repository.
+- Include a Source link in our PyPI metadata, pointing directly to this repository. @meherett
 
 ## [v1.3.0](https://github.com/hdwallet-io/python-bip38/tree/v1.3.0) (2024-11-11)
 
@@ -91,11 +91,11 @@
 
 **New Additions:**
 
-- Support Python v3.13 package
+- Support Python v3.13 package. @meherett
 
 **Fix Bugs:**
 
-- Fix error message typos
+- Fix error message typos. @meherett
 
 ## [v1.2.0](https://github.com/hdwallet-io/python-bip38/tree/v1.2.0) (2024-08-24)
 
@@ -103,12 +103,12 @@
 
 **Improvements:**
 
-- Updated the *create_new_encrypted_wif* function by changing the `public_key_type` parameter to align with the `wif_type` naming convention.
-- Added and enhanced the handling of exceptions related to BIP38 for improved error management.
+- Updated the *create_new_encrypted_wif* function by changing the `public_key_type` parameter to align with the `wif_type` naming convention. @meherett
+- Added and enhanced the handling of exceptions related to BIP38 for improved error management. @meherett
 
 **Fix Bugs:**
 
-- Resolved the logic issue related to the handling of lot and sequence values.
+- Resolved the logic issue related to the handling of lot and sequence values. @meherett
 
 ## [v1.1.0](https://github.com/hdwallet-io/python-bip38/tree/v1.1.0) (2024-08-17)
 
@@ -116,8 +116,8 @@
 
 **New Additions:**
 
-- Add `network` param on BIP38 methods
-- Add custom exception
+- Add `network` param on BIP38 methods. @meherett
+- Add custom exception. @meherett
 
 ## [v1.0.1](https://github.com/hdwallet-io/python-bip38/tree/v1.0.1) (2024-08-13)
 
@@ -125,8 +125,8 @@
 
 **New Additions:**
 
-- Add `Point`, `PubicKey` & `PrivateKey` secp256k1 implementation.
-- Add `Pay to Public Key Hash (P2PKH)` address implementation.
+- Add `Point`, `PubicKey` & `PrivateKey` secp256k1 implementation. @meherett
+- Add `Pay to Public Key Hash (P2PKH)` address implementation. @meherett
 
 **New Cryptocurrencies:**
 
@@ -141,17 +141,17 @@ Now, this module supports more than 150+ cryptocurrencies, including the followi
 
 **Improvements:**
 
-- Refactored all BIP38 methods into a well-organized class structure.
-- Reorganized code by distributing certain methods into newly created `crypto.py`, `const.py`, and `wif.py` modules.
-- Modify `libs/base58.py` to accept alphabets.
+- Refactored all BIP38 methods into a well-organized class structure. @meherett
+- Reorganized code by distributing certain methods into newly created `crypto.py`, `const.py`, and `wif.py` modules. @meherett
+- Modify `libs/base58.py` to accept alphabets. @meherett
 
 **Dependencies:**
 
-- Add ECDSA `v0.18.0` package on `bip38.txt` requirements.
-- Add Furo `2024.8.6` package on `docs.txt` requirements.
-- Bump Coveralls into `v4.0.1` package on `tests.txt` requirements.
-- Bump PyTest into `v8.3.2` package on `tests.txt` requirements.
-- Bump Sphinx into `v8.0.2` package on `docs.txt` requirements.
+- Add ECDSA `v0.18.0` package on `bip38.txt` requirements. @meherett
+- Add Furo `2024.8.6` package on `docs.txt` requirements. @meherett
+- Bump Coveralls into `v4.0.1` package on `tests.txt` requirements. @meherett
+- Bump PyTest into `v8.3.2` package on `tests.txt` requirements. @meherett
+- Bump Sphinx into `v8.0.2` package on `docs.txt` requirements. @meherett
 
 ## [v0.3.0](https://github.com/hdwallet-io/python-bip38/tree/v0.3.0) (2023-10-25)
 
@@ -159,7 +159,7 @@ Now, this module supports more than 150+ cryptocurrencies, including the followi
 
 **New Additions:**
 
-- Support WIF (Wallet Import Format) testnet network
+- Support WIF (Wallet Import Format) testnet network. @meherett
 
 ## [v0.2.1](https://github.com/hdwallet-io/python-bip38/tree/v0.2.1) (2023-10-15)
 
@@ -167,7 +167,7 @@ Now, this module supports more than 150+ cryptocurrencies, including the followi
 
 **Fix Bugs:**
 
-- Fix: Some typo error
+- Fix: Some typo error. @meherett
 
 ## [v0.2.0](https://github.com/hdwallet-io/python-bip38/tree/v0.2.0) (2023-10-12)
 
@@ -175,7 +175,7 @@ Now, this module supports more than 150+ cryptocurrencies, including the followi
 
 **New Additions:**
 
-- It supports both Bitcoin `mainnet` and `testnet` network addresses.
+- It supports both Bitcoin `mainnet` and `testnet` network addresses. @meherett
 
 ## [v0.1.1](https://github.com/hdwallet-io/python-bip38/tree/v0.1.1) (2023-09-07)
 
@@ -183,10 +183,10 @@ Now, this module supports more than 150+ cryptocurrencies, including the followi
 
 **Fix Bugs:**
 
-- Fix: Some issues
+- Fix: Some issues. @meherett
 
 ## [v0.1.0](https://github.com/hdwallet-io/python-bip38/tree/v0.1.0) (2023-09-07)
 
 **New Additions:**
 
-- It supports both No EC-multiply and EC-multiply modes.
+- It supports both No EC-multiply and EC-multiply modes. @meherett
