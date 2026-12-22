@@ -413,6 +413,8 @@ BIP38 Decrypted: {
 ```
 </details>
 
+Explore more [Examples](https://github.com/hdwallet-io/python-bip38/blob/master/examples)
+
 ## Development
 
 To get started, just fork this repo, clone it locally, and run:

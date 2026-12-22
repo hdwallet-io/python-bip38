@@ -50,8 +50,6 @@ If you want to run the latest version of the code, you can install from git:
     pip install git+ssh://github.com/hdwallet-io/python-bip38.git
 
 
-For the versions available, see the `tags on this repository <https://github.com/hdwallet-io/python-bip38/tags>`_.
-
 Quick Usage
 ===========
 
@@ -452,6 +450,7 @@ EC multiply:
 
    </details>
 
+Explore more `Examples <https://github.com/hdwallet-io/python-bip38/tree/master/examples>`_
 
 Development
 ===========
