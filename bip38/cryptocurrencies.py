@@ -1481,6 +1481,16 @@ class TOACoin(ICryptocurrency):
     }
 
 
+class Triangles(ICryptocurrency):
+
+    NETWORKS = {
+        "mainnet": {
+            "wif_prefix": 0xc1,
+            "address_prefix": 0x41
+        }
+    }
+
+
 class TWINS(ICryptocurrency):
 
     NETWORKS = {
