@@ -21,7 +21,7 @@
 
 **Fix Bugs:**
 
-- Pass an explicit byte width where a fixed-length value is required, so values beginning with `0x00` are no longer built one byte short. This fixes keys that encrypted successfully but could never be decrypted, and correct passphrases being reported as incorrect. [@RexStarBSV](https://github.com/RexStarBSV)
+- Pass an explicit byte width where a fixed-length value is required, so values beginning with `0x00` are no longer built one byte short. This fixes keys that encrypted successfully but could never be decrypted, and correct passphrases being reported as incorrect. @RexStarBSV
 - Stop installing the `examples` folder as a top-level `examples` package.
 - Point the Tracker project URL to the GitHub issues page.
 - Fix the tox environments, which never installed the package and ran every environment on the same Python interpreter.
@@ -68,7 +68,7 @@
 
 **New Additions:**
 
-- Add custom new agreements for `secret,hash` function. [@kamikazechaser](https://github.com/kamikazechaser)
+- Add custom new agreements for `secret,hash` function. @kamikazechaser
   - `N` CPU/memory cost parameter (must be a power of two > 1).
   - `r`: Block size parameter. Controls memory usage.
   - `p`: Parallelization parameter. Defines how many threads can run in parallel.
