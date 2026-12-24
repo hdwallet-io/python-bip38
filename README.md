@@ -9,10 +9,11 @@
 [![PyPI Downloads](https://static.pepy.tech/personalized-badge/bip38?period=total&units=international_system&left_color=gray&right_color=black&left_text=downloads)](https://pepy.tech/projects/bip38)
 
 A Python library for the implementation of Bitcoin Improvement Proposal - 0038 / (BIP38) protocol.
-This library supports both [No EC-multiply](https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-flag-is-not-used) and [EC-multiply](https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-mode-is-used) modes and is compatible with over 150+ cryptocurrencies.
-It's specifically tailored for Pay-to-PubKey-Hash (P2PKH) address types. For more info see the [Passphrase-protected private key - BIP38](https://en.bitcoin.it/wiki/BIP_0038) spec.
+This library supports both [no EC-multiply](https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-flag-is-not-used) and [EC-multiply](https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki#encryption-when-ec-multiply-mode-is-used) modes and is compatible with over 150+ cryptocurrencies.
+It's specifically tailored for Pay-to-PubKey-Hash (P2PKH) address types.
 
-> For TypeScript/JavaScript support, explore [bip38.js](https://github.com/hdwallet-io/bip38.js), the official port of this library.
+> For more info see the [Passphrase-protected private key - BIP38](https://en.bitcoin.it/wiki/BIP_0038) spec 
+> and for TypeScript/JavaScript support, explore [bip38.js](https://github.com/hdwallet-io/bip38.js), the official port of this library.
 
 ## Installation
 
