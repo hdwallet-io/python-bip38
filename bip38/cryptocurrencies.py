@@ -500,7 +500,7 @@ class Dogecoin(ICryptocurrency):
 
     NETWORKS = {
         "mainnet": {
-            "wif_prefix": 0xf1,
+            "wif_prefix": 0x9e,
             "address_prefix": 0x1e
         },
         "testnet": {
@@ -1004,7 +1004,7 @@ class Namecoin(ICryptocurrency):
 
     NETWORKS = {
         "mainnet": {
-            "wif_prefix": 0x80,
+            "wif_prefix": 0xb4,
             "address_prefix": 0x34
         }
     }
