@@ -1,5 +1,19 @@
 # Changelog
 
+## [v1.6.1](https://github.com/hdwallet-io/python-bip38/tree/v1.6.1) (2026-12-24)
+
+[Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.6.0...v1.6.1)
+
+**Fix Bugs:**
+
+- Fix: WIF prefix of Dogecoin `mainnet`, `0x9e` (158) from Dogecoin Core (was `0xf1`, its `testnet` prefix). WIFs made by earlier versions now read only as `testnet`. [@ahmetenesdur](https://github.com/ahmetenesdur) [@meherett](https://github.com/meherett)
+- Fix: WIF prefix of Namecoin `mainnet`, `0xb4` (180) from Namecoin Core (was `0x80`, the Bitcoin prefix). [@ahmetenesdur](https://github.com/ahmetenesdur) [@meherett](https://github.com/meherett)
+
+**Enhancements:**
+
+- Update: CONTRIBUTING with pull request limits, like python-hdwallet. [@meherett](https://github.com/meherett)
+- Drop: `examples/__init__.py`, the examples are scripts, not a package. [@meherett](https://github.com/meherett)
+
 ## [v1.6.0](https://github.com/hdwallet-io/python-bip38/tree/v1.6.0) (2026-12-23)
 
 [Full Changelog](https://github.com/hdwallet-io/python-bip38/compare/v1.5.1...v1.6.0)
